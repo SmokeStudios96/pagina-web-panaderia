@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masa & Tiempo | Panadería de Masa Madre Boutique</title>
+    <meta name="description" content="Panadería artesanal especializada en procesos lentos, masa madre y granos orgánicos. El sabor del tiempo en cada bocado.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container nav-container">
+            <nav>
+                <div class="logo">MASA & TIEMPO</div>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#proceso">Nuestro Proceso</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-bg">
+                <img src="assets/hero.png" alt="Pan de masa madre artesanal" id="hero-image">
+            </div>
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>La Alquimia del Trigo y el Tiempo</h1>
+                    <p>Fermentaciones de 48 horas, harinas de piedra y el aroma de la tradición recuperada.</p>
+                    <a href="#menu" class="btn-primary">Explorar el Menú</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-tabs section-padding">
+            <div class="container">
+                <h2 class="reveal" style="text-align: center; font-size: 3rem; margin-bottom: 3rem;">Nuestras Creaciones</h2>
+                
+                <div class="tab-controls reveal">
+                    <button class="tab-btn active" data-tab="panes">Panes</button>
+                    <button class="tab-btn" data-tab="bolleria">Bollería</button>
+                    <button class="tab-btn" data-tab="cafeteria">Cafetería</button>
+                </div>
+
+                <div id="panes" class="tab-content active reveal">
+                    <div class="product-card">
+                        <img src="assets/sourdough.png" alt="Hogaza Clásica" class="product-image">
+                        <div class="product-info">
+                            <h3>Hogaza Clásica</h3>
+                            <p>Masa madre natural, 80% hidratación, corteza crujiente.</p>
+                            <span class="product-price">$5.500</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/hero.png" alt="Hogaza de Centeno" class="product-image">
+                        <div class="product-info">
+                            <h3>Hogaza de Centeno</h3>
+                            <p>Sabor intenso, miga densa y semillas de girasol.</p>
+                            <span class="product-price">$6.200</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/sourdough.png" alt="Baguette Tradición" class="product-image">
+                        <div class="product-info">
+                            <h3>Baguette Tradición</h3>
+                            <p>La esencia de París en una corteza dorada.</p>
+                            <span class="product-price">$2.800</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="bolleria" class="tab-content reveal">
+                    <div class="product-card">
+                        <img src="assets/croissants.png" alt="Croissant de Mantequilla" class="product-image">
+                        <div class="product-info">
+                            <h3>Croissant de Mantequilla</h3>
+                            <p>Laminado a mano con mantequilla de Normandía.</p>
+                            <span class="product-price">$2.600</span>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="assets/croissants.png" alt="Pain au Chocolat" class="product-image">
+                        <div class="product-info">
+                            <h3>Pain au Chocolat</h3>
+                            <p>Relleno de chocolate belga 70% cacao.</p>
+                            <span class="product-price">$2.900</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="cafeteria" class="tab-content reveal">
+                    <div class="product-card">
+                        <img src="assets/process.png" alt="Flat White" class="product-image">
+                        <div class="product-info">
+                            <h3>Flat White</h3>
+                            <p>Café de especialidad de origen único.</p>
+                            <span class="product-price">$3.200</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="proceso" class="section-padding" style="background: #EBE8E0;">
+            <div class="container">
+                <h2 class="reveal" style="font-size: 3rem; margin-bottom: 1rem;">El Arte de la Lentitud</h2>
+                <p class="reveal" style="max-width: 600px; margin-bottom: 3rem;">No usamos levaduras comerciales. Solo agua, harina, sal y la paciencia necesaria para que la naturaleza haga su magia.</p>
+                
+                <div class="process-grid reveal">
+                    <div class="process-item process-item-1">
+                        <img src="assets/process.png" alt="Kneading dough">
+                    </div>
+                    <div class="process-item process-item-2">
+                        <img src="assets/sourdough.png" alt="Fresh bread">
+                    </div>
+                    <div class="process-item process-item-3">
+                        <img src="assets/hero.png" alt="Bakery oven">
+                    </div>
+                    <div class="process-item process-item-4">
+                        <img src="assets/croissants.png" alt="Finished pastries">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding">
+            <div class="container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-slide active">
+                        <p class="testimonial-content">"El mejor pan que he probado en años. La miga es simplemente espectacular."</p>
+                        <span class="testimonial-author">— Elena R.</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <p class="testimonial-content">"Un refugio para los amantes del buen café y la bollería artesanal real."</p>
+                        <span class="testimonial-author">— Marc V.</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <p class="testimonial-content">"Se nota el respeto por el tiempo y la materia prima en cada bocado."</p>
+                        <span class="testimonial-author">— Sofía M.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="section-padding">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info reveal">
+                        <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">¿Tienes un encargo especial?</h2>
+                        <p>Visítanos en nuestro taller o escríbenos para pedidos grandes, eventos o simplemente para saludar.</p>
+                        <div style="margin-top: 2rem;">
+                            <p><strong>Dirección:</strong> Calle del Trigo 12, Barrio Alto</p>
+                            <p><strong>Horario:</strong> Mar - Dom / 8:00 - 15:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-form reveal">
+                        <form id="bakery-form">
+                            <div class="form-group">
+                                <label for="name">Nombre</label>
+                                <input type="text" id="name" required>
+                                <span class="error-message">Por favor, introduce tu nombre.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                                <span class="error-message">Introduce un email válido.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" rows="5" required></textarea>
+                                <span class="error-message">Cuéntanos qué necesitas.</span>
+                            </div>
+                            <button type="submit" class="btn-primary" style="width: 100%;">Enviar Consulta</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky WhatsApp Bar -->
+    <a href="https://wa.me/1234567890" target="_blank" class="booking-bar">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Hacer Pedido vía WhatsApp
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
